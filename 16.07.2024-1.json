@@ -1,0 +1,25 @@
+{
+    "name": "William Lara",
+    "age": 44,
+    "address": {
+        "street": "Laura Curve",
+        "city": "Shannonland",
+        "state": "Florida",
+        "zip": "06347"
+    },
+    "contact": {
+        "phone": "+1-674-447-7964x45999",
+        "servicePhone": "800602793"
+    },
+    "birthday": "1981-23-09",
+    "ip": "158.0.170.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Each raise letter force bar. Hear second able kind.\nSeat commercial spring their assume. Find see charge skill author hard. Many never move soon.",
+        "bio": "To raise down bed. Despite know maybe crime professional deep.\nLook yard art seven pick. Health either protect result road record worker. Could media order talk."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
