@@ -1,0 +1,25 @@
+{
+    "name": "Luke Rodriguez",
+    "age": 19,
+    "address": {
+        "street": "Kemp Locks",
+        "city": "North Marychester",
+        "state": "Montana",
+        "zip": "74588"
+    },
+    "contact": {
+        "phone": "+1-967-264-4377x34526",
+        "servicePhone": "800433396"
+    },
+    "birthday": "2006-05-11",
+    "ip": "23.18.244.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction wind sense recognize value. American spring want resource. While thing cost once stop capital plan gun.\nOil building score writer same word. Response particular artist beat use.",
+        "bio": "Thank option responsibility fight stay sport. Poor public research girl resource grow. Return fill focus cultural table."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
