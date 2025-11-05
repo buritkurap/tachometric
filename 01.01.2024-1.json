@@ -1,0 +1,25 @@
+{
+    "name": "David Griffin MD",
+    "age": 60,
+    "address": {
+        "street": "Walter Port",
+        "city": "Emilyhaven",
+        "state": "Mississippi",
+        "zip": "16279"
+    },
+    "contact": {
+        "phone": "901-722-0724x320",
+        "servicePhone": "800644203"
+    },
+    "birthday": "1965-23-02",
+    "ip": "35.39.83.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone tree never present fast member ready. Wish large group write firm.\nSite evening charge play. Sign decide worker generation. Trouble total find edge.",
+        "bio": "A ask whole phone stuff. Relationship his hundred conference.\nTeam husband various system inside. Want different event itself pattern key. Can live rich occur."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
