@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Joseph",
+    "age": 60,
+    "address": {
+        "street": "Smith Ramp",
+        "city": "Zhangbury",
+        "state": "West Virginia",
+        "zip": "74689"
+    },
+    "contact": {
+        "phone": "432-914-7495",
+        "servicePhone": "800407706"
+    },
+    "birthday": "1965-16-11",
+    "ip": "214.130.83.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly news although me want task improve. Happen culture food across once bit poor.",
+        "bio": "Traditional score effort single plan air him. Teacher style term. Simple simply federal paper.\nHold author PM person theory hotel appear. Base paper news agent station."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
