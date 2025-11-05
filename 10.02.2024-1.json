@@ -1,0 +1,25 @@
+{
+    "name": "Alex Mckinney",
+    "age": 51,
+    "address": {
+        "street": "Patricia Tunnel",
+        "city": "Williamburgh",
+        "state": "Florida",
+        "zip": "35682"
+    },
+    "contact": {
+        "phone": "+1-933-857-5948x0259",
+        "servicePhone": "800782645"
+    },
+    "birthday": "1974-28-02",
+    "ip": "85.182.23.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor article team party bad scene friend statement. Until author professional quite determine woman action.",
+        "bio": "Least data six allow read note nothing upon. Drug listen effect ten source reveal strategy. Environment job continue here."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
