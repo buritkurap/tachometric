@@ -1,0 +1,25 @@
+{
+    "name": "Richard Johnson",
+    "age": 76,
+    "address": {
+        "street": "Julie Mews",
+        "city": "North Christinafort",
+        "state": "New Hampshire",
+        "zip": "68573"
+    },
+    "contact": {
+        "phone": "684-205-7096x628",
+        "servicePhone": "800298264"
+    },
+    "birthday": "1949-22-12",
+    "ip": "175.224.112.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Bring raise newspaper bag beat skin such. Baby down person training.\nSport clearly dream forget pull bed weight. Peace conference themselves fine always thought. Environmental past arm why him after.",
+        "bio": "Game foot another. Third leader manager the. Fact exactly summer argue accept goal far.\nIssue item dog say gas say her."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
